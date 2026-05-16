@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "Hash": "CdvNqe133V3WoJLfnjDQCusRbiQ9mm5UF2B3/zbrPL0=",
+  "Source": "ASPCRUDAssignment",
+  "BasePath": "_content/ASPCRUDAssignment",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ASPCRUDAssignment\\wwwroot",
+      "Source": "ASPCRUDAssignment",
+      "ContentRoot": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\wwwroot\\",
+      "BasePath": "_content/ASPCRUDAssignment",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\obj\\Debug\\net9.0\\compressed\\z5f2yfepjv-3gwes9z4f3.gz",
+      "SourceId": "ASPCRUDAssignment",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/ASPCRUDAssignment",
+      "RelativePath": "css/site#[.{fingerprint=3gwes9z4f3}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\wwwroot\\css\\site.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "a2c6lc2y9q",
+      "Integrity": "kgfiffNH+SoCfTVgISITluYP5k04fP36fhqFBtBn2zc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\wwwroot\\css\\site.css",
+      "SourceId": "ASPCRUDAssignment",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\wwwroot\\",
+      "BasePath": "_content/ASPCRUDAssignment",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3gwes9z4f3",
+      "Integrity": "wysbm3YKIjMGBsWCdxSszh2au5oz8GoeJYpGEjiSiig=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.3gwes9z4f3.css",
+      "AssetFile": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\obj\\Debug\\net9.0\\compressed\\z5f2yfepjv-3gwes9z4f3.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001956947162"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "510"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kgfiffNH+SoCfTVgISITluYP5k04fP36fhqFBtBn2zc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 16 May 2026 09:27:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"wysbm3YKIjMGBsWCdxSszh2au5oz8GoeJYpGEjiSiig=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3gwes9z4f3"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-wysbm3YKIjMGBsWCdxSszh2au5oz8GoeJYpGEjiSiig="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.3gwes9z4f3.css",
+      "AssetFile": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1109"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wysbm3YKIjMGBsWCdxSszh2au5oz8GoeJYpGEjiSiig=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 16 May 2026 09:27:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3gwes9z4f3"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-wysbm3YKIjMGBsWCdxSszh2au5oz8GoeJYpGEjiSiig="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.3gwes9z4f3.css.gz",
+      "AssetFile": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\obj\\Debug\\net9.0\\compressed\\z5f2yfepjv-3gwes9z4f3.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "510"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kgfiffNH+SoCfTVgISITluYP5k04fP36fhqFBtBn2zc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 16 May 2026 09:27:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3gwes9z4f3"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kgfiffNH+SoCfTVgISITluYP5k04fP36fhqFBtBn2zc="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\obj\\Debug\\net9.0\\compressed\\z5f2yfepjv-3gwes9z4f3.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001956947162"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "510"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kgfiffNH+SoCfTVgISITluYP5k04fP36fhqFBtBn2zc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 16 May 2026 09:27:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"wysbm3YKIjMGBsWCdxSszh2au5oz8GoeJYpGEjiSiig=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-wysbm3YKIjMGBsWCdxSszh2au5oz8GoeJYpGEjiSiig="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1109"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wysbm3YKIjMGBsWCdxSszh2au5oz8GoeJYpGEjiSiig=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 16 May 2026 09:27:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-wysbm3YKIjMGBsWCdxSszh2au5oz8GoeJYpGEjiSiig="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css.gz",
+      "AssetFile": "C:\\Users\\HP\\Downloads\\ASPCRUDAssignment\\ASPCRUDAssignment9\\obj\\Debug\\net9.0\\compressed\\z5f2yfepjv-3gwes9z4f3.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "510"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kgfiffNH+SoCfTVgISITluYP5k04fP36fhqFBtBn2zc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 16 May 2026 09:27:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kgfiffNH+SoCfTVgISITluYP5k04fP36fhqFBtBn2zc="
+        }
+      ]
+    }
+  ]
+}

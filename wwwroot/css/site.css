@@ -1,0 +1,70 @@
+/* =====================================================
+   ASPCRUDAssignment – Custom Site Styles
+   ===================================================== */
+
+body {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navbar */
+.navbar-brand {
+    letter-spacing: 0.5px;
+    font-size: 1.15rem;
+}
+
+/* Cards */
+.card {
+    border-radius: 0.6rem;
+}
+
+/* Table */
+.table thead th {
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(13, 110, 253, 0.04);
+}
+
+/* Buttons */
+.btn {
+    border-radius: 0.4rem;
+}
+
+/* Input groups */
+.input-group-text {
+    background-color: #f0f4ff;
+    border-right: 0;
+    color: #6c757d;
+}
+
+.input-group .form-control {
+    border-left: 0;
+}
+
+.input-group .form-control:focus {
+    box-shadow: none;
+    border-color: #86b7fe;
+}
+
+/* Summary cards */
+.card.border-0 {
+    border-radius: 0.75rem;
+}
+
+/* Alert success toast */
+.toast-success {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 9999;
+}

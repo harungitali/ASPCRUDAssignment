@@ -1,0 +1,76 @@
+@page "{id:int}"
+@model ASPCRUDAssignment.Pages.Orders.DeleteModel
+@{
+    ViewData["Title"] = "Delete Order";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-6">
+
+        <!-- Page header -->
+        <div class="mb-4">
+            <a asp-page="Index" class="text-decoration-none text-muted small">
+                <i class="bi bi-arrow-left me-1"></i>Back to Orders
+            </a>
+            <h2 class="fw-bold mt-2 text-danger">
+                <i class="bi bi-trash me-2"></i>Delete Order
+            </h2>
+        </div>
+
+        <!-- Warning card -->
+        <div class="card border-danger shadow-sm">
+            <div class="card-header bg-danger text-white fw-semibold">
+                <i class="bi bi-exclamation-triangle-fill me-2"></i>Confirm Deletion
+            </div>
+            <div class="card-body">
+                <p class="text-muted">
+                    You are about to permanently delete this order. This action <strong>cannot be undone.</strong>
+                </p>
+
+                <!-- Order summary -->
+                <div class="list-group list-group-flush border rounded mb-4">
+                    <div class="list-group-item d-flex justify-content-between">
+                        <span class="text-muted"><i class="bi bi-hash me-1"></i>Order ID</span>
+                        <strong>#@Model.Order.Id</strong>
+                    </div>
+                    <div class="list-group-item d-flex justify-content-between">
+                        <span class="text-muted"><i class="bi bi-person me-1"></i>Customer</span>
+                        <strong>@Model.Order.CustomerName</strong>
+                    </div>
+                    <div class="list-group-item d-flex justify-content-between">
+                        <span class="text-muted"><i class="bi bi-box me-1"></i>Product</span>
+                        <strong>@Model.Order.ProductName</strong>
+                    </div>
+                    <div class="list-group-item d-flex justify-content-between">
+                        <span class="text-muted"><i class="bi bi-123 me-1"></i>Quantity</span>
+                        <strong>@Model.Order.Quantity</strong>
+                    </div>
+                    <div class="list-group-item d-flex justify-content-between">
+                        <span class="text-muted"><i class="bi bi-currency-dollar me-1"></i>Unit Price</span>
+                        <strong>$@Model.Order.Price.ToString("N2")</strong>
+                    </div>
+                    <div class="list-group-item d-flex justify-content-between">
+                        <span class="text-muted"><i class="bi bi-calculator me-1"></i>Total</span>
+                        <strong class="text-success">$@Model.Order.TotalAmount.ToString("N2")</strong>
+                    </div>
+                    <div class="list-group-item d-flex justify-content-between">
+                        <span class="text-muted"><i class="bi bi-calendar me-1"></i>Order Date</span>
+                        <strong>@Model.Order.OrderDate.ToString("MMM dd, yyyy")</strong>
+                    </div>
+                </div>
+
+                <!-- Action form -->
+                <form method="post">
+                    <input type="hidden" asp-for="Order.Id" />
+                    <div class="d-flex gap-2">
+                        <button type="submit" class="btn btn-danger px-4">
+                            <i class="bi bi-trash me-1"></i>Yes, Delete Order
+                        </button>
+                        <a asp-page="Index" class="btn btn-outline-secondary px-4">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</div>
